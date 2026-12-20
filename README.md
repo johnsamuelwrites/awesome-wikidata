@@ -65,6 +65,7 @@ Web-based tools
 - [vereinsweg.de](https://www.vereinsweg.de/) - 🖥 📱 History of 129 German football clubs (founding, stadiums, coaches, presidents, player stations) built from Wikidata, in German
 - [BubbleFacts](https://github.com/frolicchris/bubblefacts) - 🖥 Desktop app that reads facts from Wikidata, Wikipedia and MusicBrainz about the song a musician is playing and shows them as checked bubbles in an OBS stream overlay
 - [Pastlas](https://pastlas.com/) - 🖥 📱 Interactive historical world atlas and static reference pages pairing Wikidata succession lines, lifespans, and dated events with Cliopatria borders, linking every entry back to its Wikidata Q-item.
+- [Movie Scene Map](https://moviescenemap.com/) - 🖥 📱 Interactive map of where films and series were shot and where video games, anime and manga are set, built from Wikidata filming location (P915) and narrative location (P840) statements, with places read from Wikipedia and from film archives kept apart; every place and production links to its QID, and the data behind it is a CC0 download
 
 #### Shape Expressions (Entity Schemas)
 - [YASHE (Yet Another ShEx Editor)](http://www.weso.es/YASHE/) -🖥 ShEx editor
